@@ -1,4 +1,4 @@
-# DBTower | AI Platform Engineering Portfolio
+# DBTower | AI Platform & Cloud Infrastructure Portfolio
 
 **반복되는 DB 운영 문의를 셀프서비스 플랫폼 문제로 재정의하고, AI가 안전하게 진단에 참여하되 권한과 실행은 플랫폼이 통제하도록 설계했습니다.**
 
@@ -12,7 +12,7 @@ MySQL, PostgreSQL, SQL Server, Oracle, MongoDB를 하나의 운영 모델로 묶
 |---|---|
 | 어떤 문제인가 | 개발팀의 반복 DB 문의, 기종마다 흩어진 진단 도구, 승인과 실제 실행 사이의 증거 단절 |
 | 어떻게 풀었나 | 5개 DBMS의 차이를 Operator 뒤에 숨기고, 사람과 Agent가 같은 서비스 코어를 역할 범위 안에서 사용하도록 구성 |
-| 무엇을 만들었나 | Java 21·Spring Boot 4 백엔드, 정적 SPA, AI 도구 호출 루프, MCP stdio·HTTP, OAuth 2.1, 감사·마스킹, Docker·Kubernetes 자동화 |
+| 무엇을 만들었나 | Java 21·Spring Boot 4 백엔드, 정적 SPA, AI 도구 호출 루프, MCP·OAuth, CI/CD, Docker·Kubernetes·IaC 자동화 |
 | 어디까지 맡았나 | 문제 정의, 제품 흐름, 아키텍처, 백엔드·프론트엔드·Agent Runtime, 데이터 모델, 인프라, 실DB 검증과 문서화 |
 | 무엇으로 증명하나 | 재현 명령과 원문 로그를 보존한 160개 이상의 검증 절, 실제 5기종 테스트, 브라우저 E2E, before/after 측정 |
 
@@ -41,6 +41,12 @@ MySQL, PostgreSQL, SQL Server, Oracle, MongoDB를 하나의 운영 모델로 묶
 
 자세히: [[Builder Workflow|Builder-Workflow]]
 
+### 배포 이후까지 운영 가능한 형태로 만들기
+
+PR 검증부터 멀티아키텍처 이미지 게시, 컨테이너 헬스체크, Kubernetes 생성·Secret·자동 등록, 메트릭과 장애 격리, 자격증명 수명주기까지 연결했습니다.
+
+자세히: [[Cloud & Container Engineering|Cloud-Container-Engineering]]
+
 ## 대표 결과
 
 | 문제 | Before | After | 판단과 근거 |
@@ -50,6 +56,7 @@ MySQL, PostgreSQL, SQL Server, Oracle, MongoDB를 하나의 운영 모델로 묶
 | 세션 화면 10명이 대상 DB를 각각 폴링 | 30초간 150회 | 서버 허브 14회 | 실시간 UX가 관측 부하를 키우지 않게 |
 | 응답 없는 대상 하나가 전체 폴러를 막음 | 25초 초과 | 약 2초 | 로그인 단계만 제한하고 장기 작업은 보존 |
 | 인덱스 변경 전후 평균 지연 | 46.378 ms | 0.521 ms | 승인 티켓과 동일 부하로 전후 측정 |
+| 200만 행 스냅샷 보존 정리 | DELETE 1,879.9 ms | 파티션 DROP 12.8 ms | 데이터 수명주기를 테이블 구조로 이동 |
 
 측정 환경과 원문: [[검증 안내|Verification]]
 
@@ -63,20 +70,20 @@ MySQL, PostgreSQL, SQL Server, Oracle, MongoDB를 하나의 운영 모델로 묶
 
 상황, 선택지, 검증, 배운 점: [[Engineering Case Studies|Engineering-Case-Studies]]
 
-## 5분 읽기
+## 직무별 5분 읽기
 
-| 시간 | 읽을 곳 | 확인할 내용 |
-|---:|---|---|
-| 1분 | 이 페이지 | 문제, 역할, 결과 |
-| 2분 | [[제품 둘러보기|Product-Tour]] | 실제 사용 흐름과 화면 |
-| 4분 | [[AI Platform Engineering|AI-Platform-Engineering]] | Agent, MCP, 평가, 신뢰 경계 |
-| 5분 | [[Engineering Case Studies|Engineering-Case-Studies]] | 기술 판단과 실패를 닫은 과정 |
+| 관심 직무 | 권장 순서 |
+|---|---|
+| AI Platform | Home -> [[AI Platform Engineering|AI-Platform-Engineering]] -> [[Engineering Case Studies|Engineering-Case-Studies]] |
+| Cloud·Container | Home -> [[Cloud & Container Engineering|Cloud-Container-Engineering]] -> [[검증 안내|Verification]] |
+| Backend·Platform | Home -> [[아키텍처|Architecture]] -> [[Builder Workflow|Builder-Workflow]] |
+| 제품 구현 | Home -> [[제품 둘러보기|Product-Tour]] -> [[수동 테스트|Manual-Test]] |
 
 직접 실행하려면 [[시작하기|Getting-Started]], 역할을 바꿔 확인하려면 [[수동 테스트|Manual-Test]]를 따라가면 됩니다.
 
 ## 기술과 범위
 
-`Java 21` · `Spring Boot 4` · `Spring Security` · `Spring Modulith` · `PostgreSQL` · `Vanilla JavaScript` · `SSE` · `MCP` · `OAuth 2.1 / PKCE` · `Anthropic` · `Docker` · `Kubernetes` · `Terraform` · `Ansible`
+`Java 21` · `Spring Boot 4` · `Spring Security` · `Spring Modulith` · `PostgreSQL` · `Vanilla JavaScript` · `SSE` · `MCP` · `OAuth 2.1 / PKCE` · `Anthropic` · `GitHub Actions` · `Docker` · `Kubernetes` · `Terraform` · `Ansible` · `Prometheus` · `Grafana` · `Vault`
 
 이 프로젝트는 통제된 로컬·CI 환경과 실제 DB 5종에서 검증한 포트폴리오 프로젝트입니다. 실제 사내 사용자 규모나 프로덕션 트래픽을 경험한 것처럼 표현하지 않습니다.
 

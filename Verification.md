@@ -35,4 +35,22 @@ docker compose up -d
 | 릴리스별 변경 | [CHANGELOG.md](https://github.com/dj258255/dbtower/blob/main/CHANGELOG.md) |
 | 보안·수명주기 감사 | [HARDENING-ROADMAP.md](https://github.com/dj258255/dbtower/blob/main/docs/HARDENING-ROADMAP.md) |
 
+## 인프라 검증 지도
+
+| 주제 | VERIFICATION 절 |
+|---|---:|
+| Prometheus·Grafana와 exporter | 13 |
+| Kubernetes CloudNativePG E2E | 43 |
+| Ansible 멱등 실행·Terraform validate | 44~45 |
+| 멀티스테이지 이미지·Compose·GHCR | 52 |
+| 플랫폼 단일 노드 하드닝 | 64 |
+| 공유 세션과 팀 스코프 | 77 |
+| 디스크 포화 예측·호스트 신호 | 78~79 |
+| 2노드 수집 샤딩·페일오버·분산 잠금 | 80 |
+| 월 파티셔닝과 커넥션 온디맨드 | 81~82 |
+| 백업 암호화·Vault 동적 계정·CloudWatch 소스 | 86·89~90 |
+| 실시간 조회 허브와 노드 간 조율 | 140·144 |
+
+인프라 관점의 요약과 구현하지 않은 범위는 [[Cloud & Container Engineering|Cloud-Container-Engineering]]에 있습니다.
+
 새 성능 주장은 before/after를 같은 조건에서 직접 측정하고, 재현 명령과 함께 검증 문서에 추가합니다. 수치가 없는 개선 표현은 사용하지 않습니다.

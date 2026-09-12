@@ -3,6 +3,8 @@
 - [[Home]]
 - [[제품 둘러보기|Product-Tour]]
 - [[AI Platform Engineering|AI-Platform-Engineering]]
+- [[Cloud & Container Engineering|Cloud-Container-Engineering]]
+- [[Infrastructure Case Studies|Infrastructure-Case-Studies]]
 - [[Engineering Case Studies|Engineering-Case-Studies]]
 - [[Builder Workflow|Builder-Workflow]]
 
