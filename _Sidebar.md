@@ -1,15 +1,25 @@
-**DBTower Wiki**
+**Portfolio**
 
-- [[홈|Home]]
-- [[시작하기|Getting-Started]]
-- [[역할과 권한|Roles-and-Permissions]]
-- [[역할별 수동 테스트|Manual-Test]]
+- [[Home]]
+- [[제품 둘러보기|Product-Tour]]
+- [[AI Platform Engineering|AI-Platform-Engineering]]
+- [[Engineering Case Studies|Engineering-Case-Studies]]
+- [[Builder Workflow|Builder-Workflow]]
+
+**System**
+
 - [[아키텍처|Architecture]]
+- [[역할과 권한|Roles-and-Permissions]]
+- [[검증 안내|Verification]]
+
+**Run & Reference**
+
+- [[시작하기|Getting-Started]]
+- [[역할별 수동 테스트|Manual-Test]]
 - [[운영 가이드|Operations]]
 - [[API 빠른 참조|API-Quick-Reference]]
-- [[검증 안내|Verification]]
 
 ---
 
-- [GitHub 저장소](https://github.com/dj258255/dbtower)
-- [전체 문서 안내](https://github.com/dj258255/dbtower/blob/main/docs/README.md)
+- [Source Code](https://github.com/dj258255/dbtower)
+- [Documentation](https://github.com/dj258255/dbtower/blob/main/docs/README.md)
